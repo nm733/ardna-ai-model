@@ -26,11 +26,7 @@ Upload the files to Colab, then run them in this order in one notebook. The `-i`
 %run -i 5_chatbot.py
 ```
 
-## Secret (optional)
 
-- `ANTHROPIC_API_KEY` : in Colab Secrets (key icon on the left, turn on "Notebook access"), for the chatbot's smart mode.
-
-Never write keys inside the code or commit them to GitHub.
 
 ## Data you download yourself
 - FAOSTAT Food Balances CSV (file 1 asks you to upload it)
